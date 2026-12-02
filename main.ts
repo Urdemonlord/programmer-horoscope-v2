@@ -7,6 +7,8 @@ import { join } from "node:path";
 // flipped into zero people who understand the inherited code, and the
 // second punch ("the author left in March") names the specific sting.
 // Deadpan, specific to inheriting an unknown codebase, no setup wasted.
+// The entry is the whole work: one line, no build step, no runner.
+// A bad entry must fail loudly here, never ship silently to the judge.
 const ENTRY =
   "Taurus, your lucky number is the number of people who understand the code you inherited: zero, and the author left in March.";
 
